@@ -1,0 +1,51 @@
+import d1.a
+import d1.b
+import d2.a
+import d2.b
+import d3.a
+import d3.b
+import d4.a
+import d4.b
+import d5.a
+import d5.b
+import d6.a
+import d6.b
+import d7.a
+import d7.b
+import d8.a
+import d8.b
+import d9.a
+import d9.b
+import d10.a
+import d10.b
+import d11.a
+import d11.b
+import d12.a
+import d12.b
+
+if __name__ == "__main__":
+    # d1.a.solve()
+    # d1.b.solve()
+    # d2.a.solve()
+    # d2.b.solve()
+    # d3.a.solve()
+    # d3.b.solve()
+    # d4.a.solve()
+    # d4.b.solve()
+    # d5.a.solve()
+    # d5.b.solve()
+    # d6.a.solve()
+    # d6.b.solve()
+    # d7.a.solve()
+    # d7.b.solve()
+    # d8.a.solve()
+    # d8.b.solve()
+    # d9.a.solve()
+    # d9.b.solve()
+    # d10.a.solve()
+    # d10.b.solve()
+    # d11.a.solve()
+    # d11.b.solve()
+    # d12.a.solve()
+    # d12.b.solve()
+    pass
